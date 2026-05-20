@@ -27,11 +27,11 @@ Il met en pratique le **web scraping**, l’**automatisation de tâches** et l�
 
 ## 🎯 Objectifs du Projet
 
-✔️ Extraire des données depuis un site de cryptomonnaies
-✔️ Automatiser la collecte de données
-✔️ Stocker les données dans un fichier exploitable
-✔️ Suivre l’évolution des prix et tendances
-✔️ Préparer les données pour analyse
+- ✔️ Extraire des données depuis un site de cryptomonnaies
+- ✔️ Automatiser la collecte de données
+- ✔️ Stocker les données dans un fichier exploitable
+- ✔️ Suivre l’évolution des prix et tendances
+- ✔️ Préparer les données pour analyse
 
 
 ## 🔍 Données Collectées
@@ -105,12 +105,12 @@ Crypto Website Automation.ipynb
 
 ## 💡 Compétences Démontrées
 
-✔️ Web Scraping
-✔️ Automatisation Python
-✔️ Manipulation de données avec Pandas
-✔️ Analyse de données
-✔️ Structuration de datasets
-✔️ Data tracking
+- ✔️ Web Scraping
+- ✔️ Automatisation Python
+- ✔️ Manipulation de données avec Pandas
+- ✔️ Analyse de données
+- ✔️ Structuration de datasets
+- ✔️ Data tracking
 
 
 ## 👤 Auteur

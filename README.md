@@ -7,11 +7,21 @@ Il met en pratique le **web scraping**, l’**automatisation de tâches** et l�
 
 ## 📁 Structure du Projet
 
-```bash
-📦 crypto-website-automation
- ┣ 📄 Crypto Website Automation.ipynb
- ┣ 📄 crypto_data.csv (généré)
- ┗ 📄 README.md
+```
+crypto-website-automation/
+├── .gitattributes
+├── Crypto Website Automation.ipynb
+├── Crypto Website Automation.pdf
+├── LICENSE
+├── README.md
+├── data/
+│   └── API.csv
+└── streamlit/
+    ├── .streamlit/
+    │   └── secrets.toml
+    ├── app.py
+    └── requirements.txt
+
 ```
 
 
